@@ -85,6 +85,5 @@
     "vite-plugin-inspect": "^0.8.5",
     "vite-ssg": "^0.23.8",
     "vite-svg-loader": "^5.1.0"
-  },
   }
 }
