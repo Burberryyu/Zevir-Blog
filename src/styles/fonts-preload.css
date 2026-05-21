@@ -1,0 +1,71 @@
+@font-face {
+  font-family: 'Maple Mono CN';
+  src: url('/fonts/maple-cn/regular-ascii-1.woff2') format('woff2');
+  font-style: normal;
+  font-weight: 400;
+  font-display: block;
+  unicode-range: U+000D, U+0020-004A, U+006F;
+}
+
+@font-face {
+  font-family: 'Maple Mono CN';
+  src: url('/fonts/maple-cn/regular-ascii-2.woff2') format('woff2');
+  font-style: normal;
+  font-weight: 400;
+  font-display: block;
+  unicode-range: U+004B-006E, U+0070-007E;
+}
+
+@font-face {
+  font-family: 'Maple Mono CN Medium';
+  src: url('/fonts/maple-cn/medium-ascii-1.woff2') format('woff2');
+  font-style: normal;
+  font-weight: 500;
+  font-display: block;
+  unicode-range: U+000D, U+0020-0049, U+006F;
+}
+
+@font-face {
+  font-family: 'Maple Mono CN Medium';
+  src: url('/fonts/maple-cn/medium-ascii-2.woff2') format('woff2');
+  font-style: normal;
+  font-weight: 500;
+  font-display: block;
+  unicode-range: U+004A-006E, U+0070-007E;
+}
+
+@font-face {
+  font-family: 'Maple Mono CN';
+  src: url('/fonts/maple-cn/bold-ascii-1.woff2') format('woff2');
+  font-style: normal;
+  font-weight: 700;
+  font-display: block;
+  unicode-range: U+000D, U+0020-004A, U+006F;
+}
+
+@font-face {
+  font-family: 'Maple Mono CN';
+  src: url('/fonts/maple-cn/bold-ascii-2.woff2') format('woff2');
+  font-style: normal;
+  font-weight: 700;
+  font-display: block;
+  unicode-range: U+004B-006E, U+0070-007E;
+}
+
+@font-face {
+  font-family: 'Maple Mono CN';
+  src: url('/fonts/maple-cn/italic-ascii-1.woff2') format('woff2');
+  font-style: italic;
+  font-weight: 400;
+  font-display: block;
+  unicode-range: U+000D, U+0020-0047, U+006F;
+}
+
+@font-face {
+  font-family: 'Maple Mono CN';
+  src: url('/fonts/maple-cn/italic-ascii-2.woff2') format('woff2');
+  font-style: italic;
+  font-weight: 400;
+  font-display: block;
+  unicode-range: U+0048-006E, U+007C-007E;
+}

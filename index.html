@@ -1,0 +1,45 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="author" content="Zevir" />
+    <meta http-equiv="X-UA-Compatible" content="chrome=1" />
+    <meta name="revisit-after" content="7 days" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <link rel="preload" href="/fonts/maple-cn/regular-ascii-1.woff2" as="font" type="font/woff2" crossorigin />
+    <link rel="preload" href="/fonts/maple-cn/regular-ascii-2.woff2" as="font" type="font/woff2" crossorigin />
+    <link rel="preload" href="/fonts/maple-cn/medium-ascii-1.woff2" as="font" type="font/woff2" crossorigin />
+    <link rel="preload" href="/fonts/maple-cn/medium-ascii-2.woff2" as="font" type="font/woff2" crossorigin />
+    <link rel="icon" href="/logo-dark.svg" type="image/svg+xml" />
+    <link
+      rel="alternate"
+      type="application/rss+xml"
+      title="Zevir's Blog"
+      href="/feed.xml"
+    />
+    <meta name="msapplication-TileColor" content="#ffffff" />
+    <title>Zevir's Blog</title>
+    <script>
+      ;(function () {
+        const prefersDark =
+          window.matchMedia &&
+          window.matchMedia('(prefers-color-scheme: dark)').matches
+        const setting = localStorage.getItem('vueuse-color-scheme') || 'auto'
+        if (setting === 'dark' || (prefersDark && setting !== 'light'))
+          document.documentElement.classList.toggle('dark', true)
+      })()
+    </script>
+    <script async src="https://www.googletagmanager.com/gtag/js?id=G-YF1FGGK8KH"></script>
+    <script>
+      window.dataLayer = window.dataLayer || [];
+      function gtag(){dataLayer.push(arguments);}
+      gtag('js', new Date());
+
+      gtag('config', 'G-YF1FGGK8KH');
+    </script>
+  </head>
+  <body class="font-sans text-gray-700 dark:text-gray-200 relative">
+    <div id="app"></div>
+    <script type="module" src="/src/main.ts"></script>
+  </body>
+</html>
