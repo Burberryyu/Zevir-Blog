@@ -19,15 +19,56 @@ Learning: {Next} {Electron} {D3}<br>
 
 联系我
 
-<p flex="~ gap-2 wrap" class="mt--2!">
-  <a href="https://github.com/Burberryyu" target="_blank"><span op75 i-simple-icons-github /> GitHub</a>
-  <a href="" title="BurberryYu-217"><span op75 i-simple-icons-wechat /> WeChat</a>
-  <a href="" title="970886064"><span op75 i-simple-icons-tencentqq /> QQ</a>
-</p>
+<div grid="~ cols-1 md:cols-2 gap-3" class="mt-4">
+  <a
+    href="https://github.com/Burberryyu"
+    target="_blank"
+    rel="noopener noreferrer"
+    class="block rounded-xl border border-base px4 py3 no-underline! border-b-0! hover:border-b-0! hover:bg-black/3 dark:hover:bg-white/6 transition"
+  >
+    <div flex="~ items-center gap-2">
+      <span op75 i-simple-icons-github />
+      <span font-medium>GitHub</span>
+    </div>
+    <div mt2 text-sm op60 font-mono>github.com/Burberryyu</div>
+  </a>
 
-或者给我发邮件
+  <div class="rounded-xl border border-base px4 py3">
+    <div flex="~ items-center gap-2">
+      <span op75 i-simple-icons-wechat color-green-6 />
+      <span font-medium>WeChat</span>
+    </div>
+    <div mt2 text-sm op60 font-mono>
+      <TextCopy text="BurberryYu-217">
+        BurberryYu-217
+      </TextCopy>
+    </div>
+  </div>
 
-<a href="mailto:Burberryyu217@gmail.com" font-mono>Burberryyu217<span i-carbon-at/>gmail.com</a>
+  <div class="rounded-xl border border-base px4 py3">
+    <div flex="~ items-center gap-2">
+      <span op75 i-simple-icons-tencentqq color-sky-5 />
+      <span font-medium>QQ</span>
+    </div>
+    <div mt2 text-sm op60 font-mono>
+      <TextCopy text="970886064">
+        970886064
+      </TextCopy>
+    </div>
+  </div>
+
+  <div class="rounded-xl border border-base px4 py3">
+    <div flex="~ items-center gap-2">
+      <span op75 i-carbon-email />
+      <span font-medium>Email</span>
+    </div>
+    <div mt2 text-sm op60 font-mono break-all>
+      <TextCopy text="Burberryyu217@gmail.com">
+        <a href="mailto:Burberryyu217@gmail.com" class="no-underline! border-0! hover:border-0!">Burberryyu217<span i-carbon-at />gmail.com</a>
+      </TextCopy>
+    </div>
+  </div>
+</div>
 
 <div flex-auto />
 
